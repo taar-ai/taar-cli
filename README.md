@@ -58,7 +58,7 @@ and audio integration examples.
 
 ## Browser test agent
 
-The development build is adding `taar agent register --agent-config /secure/path/agent.json --json --browser` to open a browser SDK test agent. The normal command without `--browser` continues to use the headless CLI agent. This change is not yet published in CLI release archives. The earlier standalone [browser test agent](browser-agent/README.md) remains available in this checkout.
+The [v0.1.0-dev.2 preview](https://github.com/taar-ai/taar-cli/releases/tag/v0.1.0-dev.2) includes `taar agent init --override dev`, `taar agent run --runtime` and `taar agent register --agent-config /secure/path/agent.json --browser`. Add `--mic` for the physical microphone, or use `--audio-file` for a WAV fixture. The normal command without `--browser` continues to use the headless CLI agent. The earlier standalone [browser test agent](browser-agent/README.md) remains available in this checkout. The physical-microphone browser flow was not validated in the v0.1.0-dev.2 release test.
 
 ## License and notices
 
