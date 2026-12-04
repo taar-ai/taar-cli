@@ -56,6 +56,10 @@ and audio integration examples.
 - One active call per agent daemon. PCM audio handoff is local to the host.
 - macOS ARM64 and Linux AMD64 only for this preview.
 
+## Browser test agent
+
+The development build is adding `taar agent register --agent-config /secure/path/agent.json --json --browser` to open a browser SDK test agent. The normal command without `--browser` continues to use the headless CLI agent. This change is not yet published in CLI release archives. The earlier standalone [browser test agent](browser-agent/README.md) remains available in this checkout.
+
 ## License and notices
 
 The bundle includes the Taar commercial SDK license and third-party notices.
